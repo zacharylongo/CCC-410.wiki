@@ -3,7 +3,7 @@
 ## Abstract
 * Main focus: to provide free Auditing services to small businesses in the Burlington Area. 
 
-* ** The primary goals of the project will include:**
+ ** The primary goals of the project will include:**
 
 1. Crafting an auditing checklist that clearly defines what tools will be used and how.
 
