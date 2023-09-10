@@ -20,7 +20,7 @@
 ***
 ## Interest statement:
 
-* I 
+* I am choosing to pursue this idea because it strongly coincides with my career goals. Whilst I don't plan on fully immersing myself in the auditing sector, I'd like to provide consultation services in a similar manner. In the near future, I see myself in a Solutions Engineering role; with this being said, practical experience in dealing with "Customers" and sourcing service packages will be of utmost importance in my desired role. Additionally, experience in auditing procedures would give me a better understanding of the processes behind audits which would in turn level up my skills.
 
 ***
 
