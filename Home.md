@@ -20,7 +20,7 @@
 ***
 ## Interest statement:
 
-* I am choosing to pursue this idea because it strongly coincides with my career goals. Whilst I don't plan on fully immersing myself in the auditing sector, I'd like to provide consultation services in a similar manner. In the near future, I see myself in a Solutions Engineering role; with this being said, practical experience in dealing with "Customers" and sourcing service packages will be of utmost importance in my desired role. Additionally, experience in auditing procedures would give me a better understanding of the processes behind audits which would in turn level up my skills.
+* I am choosing to pursue this idea because it strongly coincides with my career goals. Whilst I don't plan on fully immersing myself in the auditing sector, I'd like to provide consultation services in a similar manner. In the near future, I see myself in a Solutions Engineering role; with this being said, practical experience in dealing with "Customers" and sourcing service packages will be of utmost importance in my desired role. Additionally, experience in auditing procedures would give me a better understanding of the processes behind audits which would in turn level up my skills. (I also love projects that are exploratory in nature, especially physically)
 
 ***
 
@@ -52,7 +52,8 @@
 
 ## Interest statement:
 
-* I 
+* I'm interested in this idea due to its strong bearing on public information. In the past I've participated in creating site-surveys for varying purposes and I've loved the process thus far. I feel that unless someone with experience and/or knowledge comes along, its unlikely that WiGLE's database will be properly reflected; which I feel a personal onus to complete. From my knowledge, there hasn't been an external look at Champlain's publicly facing endpoints in quite some time; and I'd find a huge amount of enjoyment in making it happen.
 
+* Additionally, Burlington's documentation is relatively outdated (pre-pandemic) and should be updated. I feel that the collection, analysis, and corroboration would be both personally engaging and beneficial to the overall knowledge of the area's  network architecture,
 ***
 
