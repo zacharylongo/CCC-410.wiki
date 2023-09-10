@@ -17,6 +17,13 @@
 2. Establishing goals and possible specific areas of interest with the associated business.
 
 3. Extrapolate on findings to create individual and city-wide conclusions on the state of Cyber-security in the Burlington area's cast of small businesses.
+***
+## Interest statement:
+
+* I 
+
+***
+
 
 # Option 2: WiGLE Map of Champlain's campuses and Burlington hotspots
 
@@ -42,3 +49,10 @@
 1. Enhancing understanding of Champlain and Burlington access point landscape 
 
 2. Utilizing this data to enhance similar site-surveys.
+
+## Interest statement:
+
+* I 
+
+***
+
