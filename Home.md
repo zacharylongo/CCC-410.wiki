@@ -39,8 +39,6 @@
 
 * The secondary goals of the project will include:
 
-1. Enhancing underst
+1. Enhancing understanding of Champlain and Burlington access point landscape 
 
-2. Provide a valuable service that business's may not be privy to the importance of.
-
-3. Build relationships with said businesses and have a greater understanding of the small-business landscape. (Small business clientele to possibly find service providers for) 
+2. Utilizing this data to enhance similar site-surveys.
