@@ -1,1 +1,3 @@
-Welcome to the CCC-410 wiki!
+Hi! Welcome to my CCC-410 (Capstone) Wiki!
+
+
