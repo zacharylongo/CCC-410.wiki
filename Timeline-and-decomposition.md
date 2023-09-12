@@ -34,7 +34,7 @@ The aim of this project is to perform a comprehensive security audit of wireless
 
 ### Presentation and Community Engagement 🧑‍🤝‍🧑  (2 weeks)
 - Create a compelling presentation summarizing the project, its methodology, and key findings.
-- Optimize said presentation to share the project results with faculty, peers, and relevant stakeholders.
+- Optimize said presentation to share the project results with faculty, peers, and relevant stakeholders in a way they can all understand.
 - Contribute the collected data and findings to the WiGLE database to benefit the wider community.
 
 ## Expected Outcomes 👍 
