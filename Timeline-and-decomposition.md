@@ -14,7 +14,7 @@ The aim of this project is to perform a comprehensive security audit of wireless
 
 ### Wardriving / Data Collection & Leahy Auditing 🛹 🚲  (4 weeks)
 - Equip team members with Wi-Fi-enabled devices (e.g., laptops, smartphones) and wardriving software.
-- Drive or walk through the defined geographic area while collecting Wi-Fi network data.
+- Ride, Drive, or walk through the defined geographic area while collecting Wi-Fi network data.
 - Collect SSIDs, signal strength, encryption methods, and GPS coordinates.
 - Maintain a record of the data collected for analysis.
 
