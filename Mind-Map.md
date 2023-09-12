@@ -4,4 +4,4 @@
 
 * Sourcing clients could prove difficult based on willingness and availability. This also involves risk due to the uncertain nature of people and buisnesses.
 
-*Data interpretation and analysis require properly sourced data and the ability to understand what it means. Issues could arise in deciphering the data and making conclusions on it.
+* Data interpretation and analysis require properly sourced data and the ability to understand what it means. Issues could arise in deciphering the data and making conclusions on it.
