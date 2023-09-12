@@ -18,7 +18,7 @@ The aim of this project is to perform a comprehensive security audit of wireless
 - Collect SSIDs, signal strength, encryption methods, and GPS coordinates.
 - Maintain a record of the data collected for analysis.
 
-- TBD on auditors behalf.
+- **Auditor side of the project will be TBD based on future events**
 
 ### Data Analysis and Security Auditing (2 weeks)
 - Import collected data into the WiGLE platform and cross-reference it with existing data.
