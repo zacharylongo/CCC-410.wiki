@@ -5,5 +5,4 @@
 
 [Timeline / Overview](https://github.com/zacharylongo/CCC-410/wiki/Timeline-and-decomposition)
 
-
-![image](https://github.com/zacharylongo/CCC-410/assets/71234688/6976ca32-2261-4eb4-ae02-71fcd5fc5271)
+![CCC-410 Mindmap](https://github.com/zacharylongo/CCC-410/assets/71234688/c8ca5424-251b-4ca0-b31a-97fe356fe784)
