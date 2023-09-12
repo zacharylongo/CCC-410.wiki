@@ -1,6 +1,6 @@
 # Capstone Project: Wardriving, WiGLE Mapping, and Security Auditing for Enhanced Network Protection
 
-##⛰️ 🌲  Project Overview 🦅 ⛰️ 
+## Project Overview 🦅 ⛰️ 
 The aim of this project is to perform a comprehensive security audit of wireless networks within a specific geographic area, leveraging wardriving techniques and utilizing the WiGLE platform for data collection and analysis. This project will enhance network security awareness and contribute valuable data to the WiGLE community.
 
 ## Project Phases
