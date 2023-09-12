@@ -34,17 +34,18 @@ The aim of this project is to perform a comprehensive security audit of wireless
 
 ### Presentation and Community Engagement (2 weeks)
 - Create a compelling presentation summarizing the project, its methodology, and key findings.
-- Organize a presentation to share the project results with faculty, peers, and relevant stakeholders.
+- Optimize said presentation to share the project results with faculty, peers, and relevant stakeholders.
 - Contribute the collected data and findings to the WiGLE database to benefit the wider community.
 
 ## Expected Outcomes
 1. Enhanced understanding of wireless network security.
-2. Identification of potential security risks and vulnerabilities.
+2. Identification of potential security risks and vulnerabilities in the local area.
 3. Valuable contributions to the WiGLE database.
 4. Improved security awareness within the project team and the wider community.
+5. 🌲 Time outside filling in the WiGLE data 🌲 
 
 ## Project Benefits
-This capstone project not only integrates technical rigor but also emphasizes communication and community engagement. It provides hands-on experience in security auditing, data analysis, and ethical hacking while contributing to a real-world database. Additionally, the presentation aspect allows for knowledge dissemination and interaction with peers and mentors.
+This capstone project not only integrates technical rigor but also emphasizes communication and community engagement. It provides hands-on experience in security auditing, data analysis, and ethical hacking while contributing to a real-world database. Additionally, the presentation aspect allows for knowledge dissemination and interaction with peers and mentors. _(And we would get to go outside....)_
 
 ## Challenges and Considerations
 - Ethical and legal considerations regarding data collection and security assessments performed without official license.
