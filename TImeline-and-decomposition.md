@@ -5,14 +5,14 @@ The aim of this project is to perform a comprehensive security audit of wireless
 
 ## Project Phases
 
-### Planning and Coordination (2 weeks)
+### Planning and Coordination (2 weeks) 🤔 
 - Define project scope, objectives, and geographic area of interest (e.g., Burlington and/or Champlain Campus).
 - Speak with Leahy Auditing to develop auditing procedures and gain hands-on experience. 
 - Designate roles of auditor and data collector/analyzer
 - Obtain any necessary permissions and comply with legal and ethical considerations.
 - Develop a project timeline and allocate resources.
 
-### Wardriving / Data Collection & Leahy Auditing (4 weeks)
+### Wardriving / Data Collection & Leahy Auditing 🛹 🚲  (4 weeks)
 - Equip team members with Wi-Fi-enabled devices (e.g., laptops, smartphones) and wardriving software.
 - Drive or walk through the defined geographic area while collecting Wi-Fi network data.
 - Collect SSIDs, signal strength, encryption methods, and GPS coordinates.
@@ -20,24 +20,24 @@ The aim of this project is to perform a comprehensive security audit of wireless
 
 - **Auditor side of the project will be TBD based on future events**
 
-### Data Analysis and Security Auditing (2 weeks)
+### Data Analysis and Security Auditing 🖥️ (2 weeks)
 - Import collected data into the WiGLE platform and cross-reference it with existing data.
 - Analyze the data to identify security vulnerabilities and patterns in network deployment.
 - Categorize networks based on their security posture (e.g., open, WEP, WPA, WPA2).
 - Prioritize networks for further assessment based on potential risk.
 - Based on these initial assessments; select businesses to offer auditing services to.
 
-### Security Assessment and Communication (4 weeks)
+### Security Assessment and Communication 🔐 (4 weeks)
 - For selected networks, perform deeper security assessments, including auditing techniques (IE vulnerability scanning and possibly active investigation depending on permissions.) 
 - Document findings and categorize them as critical, high, medium, or low risk.
 - Prepare detailed reports outlining vulnerabilities and recommended security improvements.
 
-### Presentation and Community Engagement (2 weeks)
+### Presentation and Community Engagement 🧑‍🤝‍🧑  (2 weeks)
 - Create a compelling presentation summarizing the project, its methodology, and key findings.
 - Optimize said presentation to share the project results with faculty, peers, and relevant stakeholders.
 - Contribute the collected data and findings to the WiGLE database to benefit the wider community.
 
-## Expected Outcomes
+## Expected Outcomes 👍 
 1. Enhanced understanding of wireless network security.
 2. Identification of potential security risks and vulnerabilities in the local area.
 3. Valuable contributions to the WiGLE database.
@@ -45,7 +45,11 @@ The aim of this project is to perform a comprehensive security audit of wireless
 5. 🌲 Time outside filling in the WiGLE data 🌲 
 
 ## Project Benefits
-This capstone project not only integrates technical rigor but also emphasizes communication and community engagement. It provides hands-on experience in security auditing, data analysis, and ethical hacking while contributing to a real-world database. Additionally, the presentation aspect allows for knowledge dissemination and interaction with peers and mentors. _(And we would get to go outside....)_
+This capstone project not only integrates technical rigor but also emphasizes communication and community engagement. It provides hands-on experience in security auditing, data analysis, and ethical hacking while contributing to a real-world database. Additionally, the presentation aspect allows for knowledge dissemination and interaction with peers and mentors. 
+
+
+
+_(And we would get to go outside....)_
 
 ## Challenges and Considerations
 - Ethical and legal considerations regarding data collection and security assessments performed without official license.
