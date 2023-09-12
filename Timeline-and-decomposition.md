@@ -25,7 +25,7 @@ The aim of this project is to perform a comprehensive security audit of wireless
 - Analyze the data to identify security vulnerabilities and patterns in network deployment.
 - Categorize networks based on their security posture (e.g., open, WEP, WPA, WPA2).
 - Prioritize networks for further assessment based on potential risk.
-- Based on these initial assessments; select businesses to offer auditing services to.
+- Based on these initial assessments; select small business(es) to offer auditing services to.
 
 ### Security Assessment and Communication 🔐 (4 weeks)
 - For selected networks, perform deeper security assessments, including auditing techniques (IE vulnerability scanning and possibly active investigation depending on permissions.) 
@@ -33,7 +33,7 @@ The aim of this project is to perform a comprehensive security audit of wireless
 - Prepare detailed reports outlining vulnerabilities and recommended security improvements.
 
 ### Presentation and Community Engagement 🧑‍🤝‍🧑  (2 weeks)
-- Create a compelling presentation summarizing the project, its methodology, and key findings.
+- Formulate a compelling presentation summarizing the project, its methodology, and key findings.
 - Optimize said presentation to share the project results with faculty, peers, and relevant stakeholders in a way they can all understand.
 - Contribute the collected data and findings to the WiGLE database to benefit the wider community.
 
@@ -42,7 +42,7 @@ The aim of this project is to perform a comprehensive security audit of wireless
 2. Identification of potential security risks and vulnerabilities in the local area.
 3. Valuable contributions to the WiGLE database.
 4. Improved security awareness within the project team and the wider community.
-5. 🌲 Time outside filling in the WiGLE data 🌲 
+5. 🌲 Time spent outside filling in the WiGLE data 🌲 
 
 ## Project Benefits
 This capstone project not only integrates technical rigor but also emphasizes communication and community engagement. It provides hands-on experience in security auditing, data analysis, and ethical hacking while contributing to a real-world database. Additionally, the presentation aspect allows for knowledge dissemination and interaction with peers and mentors. 
@@ -54,5 +54,5 @@ _(And we would get to go outside....)_
 ## Challenges and Considerations
 - Ethical and legal considerations regarding data collection and security assessments performed without official license.
 - Adherence to best practices for responsible disclosure of vulnerabilities.
-- Ensuring team members are progressing at the same rate..
+- Ensuring team members are functioning in their respective roles.
 - Technical challenges associated with wardriving and security testing.
