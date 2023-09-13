@@ -1,5 +1,5 @@
 # Zach Longo's CCC-410 (Capstone) Wiki!
-
+**The Following information all pertains to Zachary Longo's "Cyber risk assessment and WiGLE mapping capstone" designed for Champlain College**
 ## Documentation
 
 * [Initial Abstract and Topic summaries](https://github.com/zacharylongo/CCC-410/wiki/Abstract-and-topic-summaries)
