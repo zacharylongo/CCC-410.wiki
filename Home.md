@@ -8,8 +8,6 @@
 
 * [Potential References]
 
-* [Timeline / Overview]
-
 
 ## Process Visuals
 
