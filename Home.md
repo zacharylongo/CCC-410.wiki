@@ -6,9 +6,11 @@
 
 * [Timeline / Overview](https://github.com/zacharylongo/CCC-410/wiki/Timeline-and-decomposition)
 
-* [Updated Abstract](https://github.com/zacharylongo/CCC-410/wiki/Updated-Abstract)
-
 * [Potential References]
+
+## Changelog and status report
+
+* [Updated Abstract](https://github.com/zacharylongo/CCC-410/wiki/Updated-Abstract)
 
 
 ## Process Visuals
