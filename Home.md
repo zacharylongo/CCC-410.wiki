@@ -6,7 +6,7 @@
 
 * [Timeline / Overview](https://github.com/zacharylongo/CCC-410/wiki/Timeline-and-decomposition)
 
-* [ Updated Abstract ]
+* [Updated Abstract]
 
 * [Potential References]
 
