@@ -7,4 +7,4 @@
 
 As of 10/5/23, I've officially engaged with the Leahy Center for ~2 weeks. I've already begun drafting modifications for Leahy's Risk Assessment program and an updated draft with my input will likely be put into production. I'm not positive when the first assessment will begin in the cycle, however I am certain that it won't be long.
 
-Overall, I've made good progress in honing my process and direct assessment is now a certainty rather than a hypothesis.
+Overall, I've made good progress in honing my process and direct assessment is now a certainty rather than a hypothesis. Next update will likely occur once an assessment cycle begins or a fully fledged risk assessment checklist is developed.
