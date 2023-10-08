@@ -8,7 +8,7 @@
 
 * [Timeline / Overview](https://github.com/zacharylongo/CCC-410/wiki/Timeline-and-decomposition)
 
-* [References]
+* [References](https://github.com/zacharylongo/CCC-410/wiki/Potential-References)
 
 ## Changelog and status report ❗ 
 
