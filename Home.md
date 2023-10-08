@@ -2,7 +2,7 @@
 **The Following information all pertains to Zachary Longo's Cyber risk assessment and (_previously WiGLE mapping capstone)_**
 ## Documentation 📚 
 
-* [Design Project #1]
+* [Design Project #1](https://github.com/zacharylongo/CCC-410/wiki/Design-Project-%231)
 
 * [Initial Abstract and Topic summaries](https://github.com/zacharylongo/CCC-410/wiki/Abstract-and-topic-summaries)
 
