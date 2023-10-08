@@ -23,4 +23,14 @@ No
 Other:
 "
 
-*
+* "Is there a documented process for handling and reporting security incidents, including potential data breaches?
+Yes
+No
+Other:
+"
+
+* "Are employees required to undergo security awareness training on an annual basis?
+Yes
+No
+Other:
+"
