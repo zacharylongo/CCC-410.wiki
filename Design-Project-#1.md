@@ -4,9 +4,9 @@
 
 ## Main Objectives:
 
-* ** Join Leahy Center Risk Assessment Team (Completed)**
+* **Join Leahy Center Risk Assessment Team (Completed)**
 
-* ** Begin / Complete work on initial Risk Assessment Checklist in Tandem with Risk Assessment Team (Completed, check section / video for breakdown)**
+* **Begin / Complete work on initial Risk Assessment Checklist in Tandem with Risk Assessment Team (Completed, check section / video for breakdown)**
 
-* ** Scout Potential Clients**
+* **Scout Potential Clients**
 
