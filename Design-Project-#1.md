@@ -7,7 +7,7 @@
 
 * **Begin / Complete work on initial Risk Assessment Checklist in Tandem with Risk Assessment Team (Completed, check section / video for breakdown)**
 
-* **Scout Potential Clients**
+* **Scout Potential Clients** (Completed)
 
 ### Leahy Center Risk Assessment Team
 
@@ -40,4 +40,20 @@ _(These questions only represent a fraction of the ones I've created for the que
 
 Generally, the questions are heavily centered on data protection, organizational security protocols, and the risks associated with third-party vendors and SAAS providers.
 
-$$ 
+### Potential Clients:
+
+* So far, the potential clients list is rather undeveloped thus far but does have content. 
+
+* My criterion for selecting clients is rather broad but revolves around service oriented small business's in the Burlington Area.
+
+The following are my potential clients in order of preference:
+
+1.  Myer's Wood Fired (408 Shelburne Rd, Burlington, VT 05403)
+
+2. Kountry Kart Deli (155 Main St, Burlington, VT 05401)
+
+3. Three Needs (185 Pearl St, Burlington, VT 05401)
+
+_(All of these businesses (barring KKD's) have public WIFI that requires no password. With this in mind, it might interest them to evaluate the risks associated with their network.)_
+
+My next steps are to develop business proposals for these organizations and to finalize an assessment checklist in tandem with my team at Leahy.
