@@ -36,7 +36,7 @@ Other:
 "
 
 
-_(These questions only represent a fraction of the ones I've created for the questionnaire; in total, there were about 40 additions to the list including the three shown above. In the interest of Leahy, these contributions are not shown in their entirety)_
+_(These questions only represent a fraction of the ones I've created for the questionnaire; in total, there were about ***40 additions to the list*** including the three shown above. In the interest of Leahy, these contributions are not shown in their entirety)_
 
 Generally, the questions are heavily centered on data protection, organizational security protocols, and the risks associated with third-party vendors and SAAS providers.
 
