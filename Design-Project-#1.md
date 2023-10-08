@@ -34,4 +34,6 @@ Yes
 No
 Other:
 "
-_(These questions only represent a fraction of the ones I've created for the questionnaire; in total, there were about 40 additions to the list including the three shown above) _
+
+
+_(These questions only represent a fraction of the ones I've created for the questionnaire; in total, there were about 40 additions to the list including the three shown above)_
