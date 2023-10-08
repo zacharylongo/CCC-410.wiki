@@ -1,4 +1,3 @@
-# Design Project #1
 
 [Link to Video Discussion](https://github.com/zacharylongo/CCC-410/wiki/Design-Project-%231)
 
@@ -10,3 +9,18 @@
 
 * **Scout Potential Clients**
 
+### Leahy Center Risk Assessment Team
+
+*  In the last 3.5 weeks, I've managed to join LCDI's Risk Assessment Team.
+
+* As mentioned in the video, I've completed my first revision draft of our controls questionnaire; this draft includes additions speaking on OSINT principles and developing risk management protocols within organization.
+
+Some sample questions include:
+
+* "Is there a process for monitoring and managing the security of third-party vendors and contractors with access to sensitive data?
+Yes
+No
+Other:
+"
+
+*
