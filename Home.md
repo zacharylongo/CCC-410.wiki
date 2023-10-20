@@ -3,7 +3,7 @@
 
 ## Changelog and status report ❗ 
 
-* [Additions 10/20/23]
+* [Content Update 10/20/23](https://github.com/zacharylongo/CCC-410/wiki/Content-Update-10-20-23)
 
 * [Abstract Additions 10/1/23 ](https://github.com/zacharylongo/CCC-410/wiki/Updated-Abstract)
 
