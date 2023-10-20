@@ -3,7 +3,7 @@
 
 ### Current Objective due for 11/12/13:
 
-* ** Design, draft, and complete first iteration of LCDI Risk Assessment OSINT framework/component**
+* **Design, draft, and complete first iteration of LCDI Risk Assessment OSINT framework/component**
 
 ## Changelog and status report ❗ 
 
