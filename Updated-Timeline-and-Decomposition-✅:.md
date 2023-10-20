@@ -22,17 +22,28 @@ The aim of this project is to design and implement an OSINT component/framework 
 - ~~Collect SSIDs, signal strength, encryption methods, and GPS coordinates.~~
 - ~~Maintain a record of the data collected for analysis.~~
 
-### Proj
+### Develop Risk Assessment OSINT frameworks for implementation (2-3 weeks)
+
+- Create OSINT Templates (Completed)
+- Update documentation and materials (Completed)
+- Run a test run of framework on current LC client (In-progress)
+- Implement and sharpen materials & framework (In-progress)
+
+## Fully implement OSINT component:
+
+- Add to official Leahy Documentation
+- Expand necessary areas of interest
+- Utilize new framework in a successful assessment (Seperate from inital assessment)
+-
+
 
 ## Project Benefits
-This capstone project not only integrates technical rigor but also emphasizes communication and community engagement. It provides hands-on experience in security auditing, data analysis, and ethical hacking while contributing to a real-world database. Additionally, the presentation aspect allows for knowledge dissemination and interaction with peers and mentors. 
+This capstone project is meant to further expand Leahy Operations and provide an easy way to on-board new Risk Assessment Specialists in future endeavors. Expanding Leahy Operations would add to the legitimacy of current Risk Assessment team practices and overall improve the effectiveness of security efforts. Additionally, practical experience will add to my own expertise in Risk Assessment, Project Development/Implementation, and client relations.
 
-
-
-_(And we would get to go outside....)_
 
 ## Challenges and Considerations
 - Ethical and legal considerations regarding data collection and security assessments performed without official license.
 - Adherence to best practices for responsible disclosure of vulnerabilities.
-- Ensuring team members are functioning in their respective roles.
-- Technical challenges associated with wardriving and security testing.
+- Ensuring the thorough documentation of processes in the hopes that a new Leahy intern could recreate processes without outside assistance.
+- Technical challenges associated with security testing.
+- Licensing for OSINT services used for compilation and research.
