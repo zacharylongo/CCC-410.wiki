@@ -29,11 +29,13 @@ Discreet Tasks:
 
 ## Documentation 📚 
 
+* [Updated Timeline and Overview](https://github.com/zacharylongo/CCC-410/wiki/Updated-Timeline-and-Decomposition-%E2%9C%85:)
+
 * [Design Project #1](https://github.com/zacharylongo/CCC-410/wiki/Design-Project-%231)
 
 * [Initial Abstract and Topic summaries](https://github.com/zacharylongo/CCC-410/wiki/Abstract-and-topic-summaries)
 
-* [Timeline / Overview](https://github.com/zacharylongo/CCC-410/wiki/Timeline-and-decomposition)
+* _[Timeline / Overview (Deprecated)_](https://github.com/zacharylongo/CCC-410/wiki/Timeline-and-decomposition)
 
 * [References](https://github.com/zacharylongo/CCC-410/wiki/Potential-References)
 
