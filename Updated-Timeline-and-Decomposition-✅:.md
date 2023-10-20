@@ -29,12 +29,11 @@ The aim of this project is to design and implement an OSINT component/framework 
 - Run a test run of framework on current LC client (In-progress)
 - Implement and sharpen materials & framework (In-progress)
 
-## Fully implement OSINT component:
+## Fully implement OSINT component: (Unsure, 2-3 weeks)
 
 - Add to official Leahy Documentation
 - Expand necessary areas of interest
 - Utilize new framework in a successful assessment (Seperate from inital assessment)
--
 
 
 ## Project Benefits
