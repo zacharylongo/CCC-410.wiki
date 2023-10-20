@@ -1,7 +1,7 @@
 # Zach Longo's CCC-410 (Capstone) Wiki!
 **The Following information all pertains to Zachary Longo's Cyber risk assessment and (_previously WiGLE mapping capstone)_**
 
-### Current Objective due for 11/12/13:
+### Current Objective due for 11/12/13 🎯:
 
 * **Design, draft, and complete first iteration of LCDI Risk Assessment OSINT framework/component & apply it to an assessment**
 
