@@ -1,5 +1,11 @@
 # Zach Longo's CCC-410 (Capstone) Wiki!
 **The Following information all pertains to Zachary Longo's Cyber risk assessment and (_previously WiGLE mapping capstone)_**
+
+## Changelog and status report ❗ 
+
+* [Abstract Additions 10/1 ](https://github.com/zacharylongo/CCC-410/wiki/Updated-Abstract)
+
+
 ## Documentation 📚 
 
 * [Design Project #1](https://github.com/zacharylongo/CCC-410/wiki/Design-Project-%231)
@@ -9,10 +15,6 @@
 * [Timeline / Overview](https://github.com/zacharylongo/CCC-410/wiki/Timeline-and-decomposition)
 
 * [References](https://github.com/zacharylongo/CCC-410/wiki/Potential-References)
-
-## Changelog and status report ❗ 
-
-* [Abstract Additions 10/1 ](https://github.com/zacharylongo/CCC-410/wiki/Updated-Abstract)
 
 
 ## Process Visuals 🖌️ 
