@@ -3,9 +3,13 @@
 
 ## Changelog and status report ❗ 
 
-* [Abstract Additions 10/1 ](https://github.com/zacharylongo/CCC-410/wiki/Updated-Abstract)
+* [Additions 10/20/23]
+
+* [Abstract Additions 10/1/23 ](https://github.com/zacharylongo/CCC-410/wiki/Updated-Abstract)
 
 ## Materials / Templates 🛠️
+
+* [OSINT Template (Document)](https://docs.google.com/document/d/1IsyIZERB9DDF6LXkV9NuPLTxdYG8adBg-VCz68h8jss/edit?usp=sharing)
 
 * [OSINT Template (Spreadsheet)](https://docs.google.com/spreadsheets/d/1_HycCE5-4nsBFnW-T22D1iEqwVL8kREp/edit?usp=sharing&ouid=103703375446300292160&rtpof=true&sd=true)
 
