@@ -12,7 +12,7 @@ The aim of this project is to design and implement an OSINT component/framework 
 ### Planning and Coordination (Complete) 🤔 
 - ~~Define project scope, objectives, and geographic area of interest (e.g., Burlington and/or Champlain Campus).~~
 - Speak with Leahy Assessment team to develop auditing procedures and gain hands-on experience. 
-- Designate roles of auditor and data collector/analyzer
+- ~~Designate roles of auditor and data collector/analyzer~~
 - Obtain any necessary permissions and comply with legal and ethical considerations.
 - Develop a project timeline and allocate resources.
 
