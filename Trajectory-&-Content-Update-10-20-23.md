@@ -8,3 +8,7 @@
 
 * Added "Materials" subsection. This section includes "OSINT Template (Document)" and "OSINT Template (Sheet)" These templates were Codeveloped during my time at COM|CODE GmbH and are designed to act as affirmative methods of discovery & presentation of OSINT findings and concepts. These templates contain mentions of liability and links to all tools/services used to find the information that should be filled in.
 
+* Created an updated Timeline and Objectives page to record changes.
+
+* Updated other misc documentation portions
+
