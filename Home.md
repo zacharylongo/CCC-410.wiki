@@ -3,7 +3,15 @@
 
 ### Current Objective due for 11/12/13:
 
-* **Design, draft, and complete first iteration of LCDI Risk Assessment OSINT framework/component**
+* **Design, draft, and complete first iteration of LCDI Risk Assessment OSINT framework/component & apply it to an assessment**
+
+Discreet Tasks:
+
+1. Create OSINT component deliverables in template format (Complete)
+
+2. Adapt templates to Leahy specifications and merge with current Risk Assessment Frameworks (In-progress)
+
+3. Implement newly created OSINT frameworks into an active Risk Assessment (Not-started)
 
 ## Changelog and status report ❗ 
 
