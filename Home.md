@@ -8,7 +8,7 @@
 
 ## Current Progress
 
-* **Please refer to "[Development and Automation of OSINT Procedure](github.com/users/zacharylongo/projects/1) Progress is tracked using Kanban board format**
+* **Please refer to [Development and Automation of OSINT Procedure](github.com/users/zacharylongo/projects/1) Progress is tracked using Kanban board format**
 
 ## Changelog and status report ❗ 
 
