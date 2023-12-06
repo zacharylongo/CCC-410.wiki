@@ -1,5 +1,6 @@
 # Zach Longo's CCC-410 (Capstone) Wiki!
-**The Following information all pertains to Zachary Longo's Cyber risk assessment and (_previously WiGLE mapping capstone)_**
+**The Following information all pertains to Zachary Longo's Procedural Automation of OSINT (Open Source Intelligence) within Cyber-Threat Analysis**
+
 
 ### Current Objective due for 11/12/13 🎯
 
