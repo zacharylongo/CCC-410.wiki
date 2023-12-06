@@ -6,13 +6,9 @@
 
 * **Design, draft, and complete first iteration of LCDI Risk Assessment OSINT framework/component & apply it to an assessment**
 
-Discreet Tasks:
+## Current Progress
 
-1. Create OSINT component deliverables in template format (Complete)
-
-2. Adapt templates to Leahy specifications and merge with current Risk Assessment Frameworks (In-progress)
-
-3. Implement newly created OSINT frameworks into an active Risk Assessment (Not-started)
+* **Please refer to "Projects" tab. Progress is tracked using Kanban board format**
 
 ## Changelog and status report ❗ 
 
