@@ -8,7 +8,7 @@
 
 ## Current Progress
 
-* **Please refer to "Projects" tab. Progress is tracked using Kanban board format**
+* **Please refer to ["Projects"](https://github.com/zacharylongo/CCC-410/projects?query=is%3Aopen) tab. Progress is tracked using Kanban board format**
 
 ## Changelog and status report ❗ 
 
