@@ -11,6 +11,8 @@
 * **Please refer to [Development and Automation of OSINT Procedure](github.com/users/zacharylongo/projects/1)**
 ## Changelog and status report ❗ 
 
+* [Content Update 12/6/23](https://github.com/zacharylongo/CCC-410/wiki/Content-Update-12-6-23)
+
 * [Content Update 10/20/23](https://github.com/zacharylongo/CCC-410/wiki/Trajectory-&-Content-Update-10-20-23)
 
 * [Abstract Additions 10/1/23 ](https://github.com/zacharylongo/CCC-410/wiki/Updated-Abstract)
