@@ -2,11 +2,7 @@
 **The Following information all pertains to Zachary Longo's Procedural Automation of OSINT (Open Source Intelligence) within Cyber-Threat Analysis**
 
 
-### Current Objective due for 11/12/13 🎯
-
-* **Design, draft, and complete first iteration of LCDI Risk Assessment OSINT framework/component & apply it to an assessment**
-
-## Current Progress
+### Current Objectives 🎯
 
 * **Please refer to [Development and Automation of OSINT Procedure](github.com/users/zacharylongo/projects/1)**
 ## Changelog and status report ❗ 
