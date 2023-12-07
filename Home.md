@@ -4,7 +4,7 @@
 
 ### Current Objectives 🎯
 
-* **Please refer to [Development and Automation of OSINT Procedure](github.com/users/zacharylongo/projects/1)**
+* **Please refer to [Development and Automation of OSINT Procedure](https://github.com/users/zacharylongo/projects/1)**
 ## Changelog and status report ❗ 
 
 * [Content Update 12/6/23](https://github.com/zacharylongo/CCC-410/wiki/Content-Update-12-6-23)
