@@ -7,7 +7,7 @@
 * **Please refer to [Development and Automation of OSINT Procedure](https://github.com/users/zacharylongo/projects/1)**
 ## Changelog and status report ❗ 
 
-* [[Week 3 Reflection 2/1/24]]
+* [[Week 3 Reflection (Week of 2/1/24)]]
 
 * [[Week 2 Reflection 1/27/24]]
 
