@@ -20,4 +20,4 @@
 
 **Thoughts/ideas that may impact the next week of work on your Capstone**
 
-* I NEED to automate next week, this has been delayed long enough. However, the project is starting to become for tangible in nature.
+* I automated one component. My next task on this topic is to implement the next API.
