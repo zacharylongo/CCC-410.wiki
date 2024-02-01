@@ -7,6 +7,8 @@
 * **Please refer to [Development and Automation of OSINT Procedure](https://github.com/users/zacharylongo/projects/1)**
 ## Changelog and status report ❗ 
 
+* [[Week 3 Reflection 2/1/24]]
+
 * [[Week 2 Reflection 1/27/24]]
 
 * [Content Update 12/6/23](https://github.com/zacharylongo/CCC-410/wiki/Content-Update-12-6-23)
