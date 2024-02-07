@@ -33,7 +33,7 @@
 
 * [_Timeline / Overview (Deprecated)_](https://github.com/zacharylongo/CCC-410/wiki/Timeline-and-decomposition)
 
-* [References](https://github.com/zacharylongo/CCC-410/wiki/Potential-References)
+* [References](https://github.com/zacharylongo/CCC-410/wiki/References)
 
 
 ## Process Visuals 🖌️ 
