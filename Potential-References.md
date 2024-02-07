@@ -9,4 +9,5 @@
 |[NIST Guidelines on Network Security Testing](https://www.nist.gov/publications/guideline-network-security-testing) | The offical NIST guide to Network Security Assessments.
 | [NIST CyberSecurity Framework 2.0 Draft](https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-20/ipd)| This is the updated Cybersecurity framework recently published by NIST. Contains plenty of valuable assessment info and will likely replace current models  |
 |[Smartsheet Cyber Security Assessment template](https://www.smartsheet.com/content/cyber-security-assessment-templates)| A good template for Cyber Risk Assessments. Might be of use when developing a deliverable product.|
+| [Intellx.io SDK](https://github.com/IntelligenceX/SDK) | This is the official SDK (Software Development Kit) released by Intelx.io. This gave me the commands necessary to create the first draft of my Python program.    |
 | Author B. (Year). *Title of Report*. Report Publisher. | This source is a report authored by Author B and published by Report Publisher in Year. It covers...      |
