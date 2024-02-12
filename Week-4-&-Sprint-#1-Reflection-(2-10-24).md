@@ -14,3 +14,11 @@ The vast majority of this sprint was spent creating the code designed to automat
 
 ## Week 4
 
+Week 4 was spent making this documentation and finalizing format errors. In comparisons to weeks #1 and #3, it was much less productive. The work completed this week has eased the transition into Sprint #2; the tasks completed are as follows:
+
+1. Changed column labels in Export
+
+2. Fully remodeled Github mainpage and CCC-410 Repo
+
+3. Updated Documentation page
+
