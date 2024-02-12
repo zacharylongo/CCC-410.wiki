@@ -22,3 +22,4 @@ Week 4 was spent making this documentation and finalizing format errors. In comp
 
 3. Updated Documentation page
 
+Before this week I hadn't realized how versatile a github .readme file could be. With very little legwork I was able to heavily increase the usability and visual appeal of my documentation and homepages. Other than this, I was not exposed to any new info relating to the project.
