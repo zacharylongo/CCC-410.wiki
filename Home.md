@@ -5,7 +5,9 @@
 ### Current Objectives 🎯
 
 * **Please refer to [Development and Automation of OSINT Procedure](https://github.com/users/zacharylongo/projects/1)**
-## Changelog and status report ❗ 
+## Changelog and status report ❗
+
+* [[Week 10 Reflection]] 
 
 * [[Week 9 Reflection]]
 
