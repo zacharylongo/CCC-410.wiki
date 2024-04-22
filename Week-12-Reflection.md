@@ -1,0 +1,3 @@
+Hi!
+
+This week I made progress in updating my code annotations and other associated readability facets. Overall I believe my code was almost-adequately annotated however some portions could have been much clearer or more concise. With deadlines looming, I'd prefer to not have to spend my time doing accessory documentation that I was meant to complete properly beforehand. With this in mind, my next steps are to work out any error handling bugs (which there are) and begin the process of creating actual documentation for the use of this tool.
