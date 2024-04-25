@@ -7,6 +7,10 @@
 * Please refer to [FireWatch](https://github.com/users/zacharylongo/projects/3)
 * <strike>Please refer to<strike> <strike>[Development and Automation of OSINT Procedure](https://github.com/users/zacharylongo/projects/1)</strike>
 
+### Discreet tasks:
+
+[Here](https://github.com/users/zacharylongo/projects/3)
+
 ## Changelog and status report ❗
 
 * [[Week 13 Reflection]]
