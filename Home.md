@@ -2,14 +2,14 @@
 **The Following information all pertains to Zachary Longo's Procedural Automation of OSINT (Open Source Intelligence) within Cyber-Threat Analysis**
 
 
-### Current Objectives 🎯
+### Current Objectives & Discreet Tasks 🎯
 
 * Please refer to [FireWatch](https://github.com/users/zacharylongo/projects/3)
 * <strike>Please refer to<strike> <strike>[Development and Automation of OSINT Procedure](https://github.com/users/zacharylongo/projects/1)</strike>
 
-### Discreet tasks:
+### User Guide:
 
-[Updated Kanban](https://github.com/users/zacharylongo/projects/3)
+[Click Here for User/Install Guide](https://github.com/zacharylongo/CCC-410)
 
 ## Changelog and status report ❗
 
