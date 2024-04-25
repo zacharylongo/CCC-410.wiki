@@ -9,7 +9,7 @@
 
 ### Discreet tasks:
 
-[Here](https://github.com/users/zacharylongo/projects/3)
+[Updated Kanban](https://github.com/users/zacharylongo/projects/3)
 
 ## Changelog and status report ❗
 
