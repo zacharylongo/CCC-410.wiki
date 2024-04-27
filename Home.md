@@ -4,7 +4,12 @@
 
 ### Current Objectives & Discreet Tasks 🎯
 
+For sprints 3 & 4:
+
 * Please refer to [FireWatch](https://github.com/users/zacharylongo/projects/3)
+
+For Sprints 1 & 2: 
+
 * <strike>Please refer to<strike> <strike>[Development and Automation of OSINT Procedure](https://github.com/users/zacharylongo/projects/1)</strike>
 
 ### User Guide:
