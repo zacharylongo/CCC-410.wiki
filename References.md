@@ -1,13 +1,15 @@
 # References
 
-## Network Security Assessments
-
-| **Source**         | **Explanation**                                                                                                   |
-|--------------------|-------------------------------------------------------------------------------------------------------------------|
-[Analysis framework of network security situational awareness and comparison of implementation methods](https://jwcn-eurasipjournals.springeropen.com/articles/10.1186/s13638-019-1506-1)      | Provides an in-depth explanation of situational awareness and provides a unique lense to view Network Security through   |
-| [Network Security Assessment Overview: O'Reilly](https://www.oreilly.com/library/view/network-security-assessment/9780596510305/ch01.html) | Provides a great topic-overview for the subject of Network Security Assessments            |
-|[NIST Guidelines on Network Security Testing](https://www.nist.gov/publications/guideline-network-security-testing) | The offical NIST guide to Network Security Assessments.
-| [NIST CyberSecurity Framework 2.0 Draft](https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-20/ipd)| This is the updated Cybersecurity framework recently published by NIST. Contains plenty of valuable assessment info and will likely replace current models  |
-|[Smartsheet Cyber Security Assessment template](https://www.smartsheet.com/content/cyber-security-assessment-templates)| A good template for Cyber Risk Assessments. Might be of use when developing a deliverable product.|
-| [Intellx.io SDK](https://github.com/IntelligenceX/SDK) | This is the official SDK (Software Development Kit) released by Intelx.io. This gave me the commands necessary to create the first draft of my Python program.    |
-| Author B. (Year). *Title of Report*. Report Publisher. | This source is a report authored by Author B and published by Report Publisher in Year. It covers...      |
+| Source                                                                                        | Explanation                                                                                                   |
+|----------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+| [Analysis framework of network security situational awareness and comparison of implementation methods](https://jwcn-eurasipjournals.springeropen.com/articles/10.1186/s13638-019-1506-1) | Provides an in-depth explanation of situational awareness and provides a unique lens to view Network Security through |
+| [Network Security Assessment Overview: O'Reilly](https://www.oreilly.com/library/view/network-security-assessment/9780596510305/ch01.html)       | Provides a great topic-overview for the subject of Network Security Assessments            |
+| [NIST Guidelines on Network Security Testing](https://www.nist.gov/publications/guideline-network-security-testing)                       | The official NIST guide to Network Security Assessments                                                      |
+| [NIST CyberSecurity Framework 2.0 Draft](https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-20/ipd)                        | This is the updated Cybersecurity framework recently published by NIST. Contains plenty of valuable assessment info and will likely replace current models  |
+| [Smartsheet Cyber Security Assessment template](https://www.smartsheet.com/content/cyber-security-assessment-templates)                     | A good template for Cyber Risk Assessments. Might be of use when developing a deliverable product.           |
+| [Intellx.io SDK](https://github.com/IntelligenceX/SDK)                                      | This is the official SDK (Software Development Kit) released by Intelx.io. This gave me the commands necessary to create the first draft of my Python program.    |
+| Pandas Python Library documentation: [https://pandas.pydata.org/](https://pandas.pydata.org/) | Official documentation for the Pandas Python Library.                                                        |
+| Shodan SDK: [https://developer.shodan.io/](https://developer.shodan.io/)                     | SDK provided by Shodan for accessing their data and services.                                                 |
+| WebOSINT: [https://github.com/C3n7ral051nt4g3ncy/WebOSINT](https://github.com/C3n7ral051nt4g3ncy/WebOSINT)   | Open-source tool for conducting web-based open-source intelligence (OSINT) investigations.                   |
+| Shodan Basics: [https://help.shodan.io/the-basics/navigating-the-website](https://help.shodan.io/the-basics/navigating-the-website)       | Provides fundamental information on navigating the Shodan website.                                            |
+| How I found pandas: [https://www.reddit.com/r/learnpython/comments/txyk6v/how_do_i_save_a_python_output_in_the_terminal_to/](https://www.reddit.com/r/learnpython/comments/txyk6v/how_do_i_save_a_python_output_in_the_terminal_to/) | Reddit thread discussing how to find information on the Pandas library.                                      |
