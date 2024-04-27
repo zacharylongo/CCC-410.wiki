@@ -47,6 +47,9 @@ For Sprints 1 & 2:
 * [OSINT Template (Document)](https://docs.google.com/document/d/1IsyIZERB9DDF6LXkV9NuPLTxdYG8adBg-VCz68h8jss/edit?usp=sharing)
 
 * [OSINT Template (Spreadsheet)](https://docs.google.com/spreadsheets/d/1_HycCE5-4nsBFnW-T22D1iEqwVL8kREp/edit?usp=sharing&ouid=103703375446300292160&rtpof=true&sd=true)
+## References: 🎓
+
+* [References](https://github.com/zacharylongo/CCC-410/wiki/References)
 
 ## Documentation 📚 
 
@@ -58,7 +61,6 @@ For Sprints 1 & 2:
 
 * [_Timeline / Overview (Deprecated)_](https://github.com/zacharylongo/CCC-410/wiki/Timeline-and-decomposition)
 
-* [References](https://github.com/zacharylongo/CCC-410/wiki/References)
 
 
 ## Process Visuals 🖌️ 
