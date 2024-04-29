@@ -52,7 +52,7 @@ For Sprints 1 & 2:
 * [References](https://github.com/zacharylongo/CCC-410/wiki/References)
 
 ## Documentation 📚 
-* [Design Project #2]
+* ][Design Project #2]]
 
 * [Updated Timeline and Overview](https://github.com/zacharylongo/CCC-410/wiki/Updated-Timeline-and-Decomposition-%E2%9C%85:)
 
